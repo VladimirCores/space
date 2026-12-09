@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Cores</title>
+    <link href="https://vladimircores.github.io/space/feed.xml" rel="self" />
+    <link href="https://vladimircores.github.io/space" />
+    <updated>1970-01-01T03:00:00+03:00</updated>
+    <author>
+        <name>Vladimir Cores</name>
+    </author>
+    <id>https://vladimircores.github.io/space</id>
+
+</feed>

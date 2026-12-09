@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Cores",
+    "description": "",
+    "home_page_url": "https://vladimircores.github.io/space",
+    "feed_url": "https://vladimircores.github.io/space/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Vladimir Cores"
+    },
+    "items": [
+    ]
+}
